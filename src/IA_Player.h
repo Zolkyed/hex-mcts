@@ -18,7 +18,7 @@ class IA_Player : public Player_Interface {
     int thinkingTimeMs;
     double explorationWeight;
 public:
-    IA_Player(char player, unsigned int taille = 10, int thinkingTimeMs = 1500, double explorationWeight = 0.7)
+    IA_Player(char player, unsigned int taille = 10, int thinkingTimeMs = 200, double explorationWeight = 0.7)
         : board(taille) {
         assert(player == 'X' || player == 'O');
         this->thinkingTimeMs = thinkingTimeMs;
